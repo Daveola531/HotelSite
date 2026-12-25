@@ -1,0 +1,365 @@
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  color: #202638;
+}
+
+.navbar-brand {
+  color: #172554;
+}
+
+.navbar-brand span,
+.learn-footer h3 span {
+  color: #2563eb;
+}
+
+.nav-link {
+  font-weight: 500;
+}
+
+.learn-hero {
+  background: #f1f5ff;
+  padding: 80px 0;
+}
+
+.hero-label,
+.section-label {
+  color: #2563eb;
+  font-size: 13px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.learn-hero h1 {
+  font-size: 52px;
+  font-weight: bold;
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.learn-hero h1 span {
+  color: #2563eb;
+}
+
+.learn-hero p {
+  color: #64748b;
+  line-height: 1.8;
+}
+
+.hero-image {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.hero-search {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: white;
+  padding: 10px 15px;
+  border-radius: 10px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.hero-search input {
+  border: none;
+  outline: none;
+  flex: 1;
+  min-width: 0;
+  padding: 8px 0;
+}
+
+.hero-search i {
+  color: #2563eb;
+}
+
+.hero-stats h4 {
+  font-weight: bold;
+  margin-bottom: 3px;
+  color: #2563eb;
+}
+
+.hero-stats small {
+  color: #64748b;
+}
+
+.categories-section,
+.courses-section {
+  padding: 85px 0;
+}
+
+.categories-section h2,
+.courses-section h2 {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.category-card {
+  padding: 30px 15px;
+  background: #f1f5ff;
+  text-align: center;
+  border-radius: 12px;
+  height: 100%;
+  transition: 0.3s;
+}
+
+.category-card:hover {
+  background: #2563eb;
+  color: white;
+  transform: translateY(-5px);
+}
+
+.category-card i {
+  font-size: 35px;
+  margin-bottom: 12px;
+  display: block;
+}
+
+.category-card h6 {
+  font-weight: bold;
+  margin: 0;
+}
+
+.course-card {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  height: 100%;
+  box-shadow: 0 5px 25px rgba(0, 0, 0, 0.07);
+  transition: 0.3s;
+}
+
+.course-card:hover {
+  transform: translateY(-7px);
+}
+
+.course-card > img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.course-category {
+  background: #eaf0ff;
+  color: #2563eb;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+.learning-banner {
+  padding: 85px 20px;
+  background: #172554;
+  color: white;
+}
+
+.learning-banner p {
+  color: #cbd5e1;
+  margin: 15px 0 25px;
+}
+
+.learn-footer {
+  padding: 55px 0 25px;
+  background: #0f172a;
+  color: white;
+}
+
+.learn-footer p {
+  color: #cbd5e1;
+}
+
+.learn-footer a {
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.learn-footer a:hover {
+  color: #60a5fa;
+}
+
+.course-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 15px;
+}
+
+.course-modal {
+  width: 100%;
+  max-width: 500px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: white;
+  border-radius: 15px;
+  padding: 25px;
+}
+
+.course-modal > img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+@media (max-width: 768px) {
+  .learn-hero {
+    padding: 60px 0;
+  }
+
+  .learn-hero h1 {
+    font-size: 37px;
+  }
+
+  .hero-image {
+    height: 280px;
+  }
+
+  .categories-section,
+  .courses-section {
+    padding: 60px 0;
+  }
+}
+
+@media (max-width: 400px) {
+  .hero-search {
+    flex-wrap: wrap;
+  }
+
+  .hero-search .btn {
+    width: 100%;
+  }
+}
+
+
+
+
+
+
+
+
+
+
+
+/* Hero animations */
+
+.learn-hero .hero-label {
+  animation: fadeIn 1s ease forwards;
+}
+
+.learn-hero h1 {
+  animation: slideUp 0.9s ease forwards;
+}
+
+.learn-hero p,
+.hero-search {
+  animation: slideUp 1.2s ease forwards;
+}
+
+.hero-stats {
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.hero-image {
+  animation: fadeInRight 1.2s ease forwards;
+}
+
+/* Course and category animations */
+
+.category-card {
+  transition: transform 0.3s ease, background 0.3s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-8px);
+}
+
+.course-card {
+  animation: slideUp 0.8s ease both;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
+/* Button animations */
+
+.btn {
+  transition: all 0.3s ease;
+}
+
+.btn:hover {
+  transform: translateY(-3px);
+}
+
+/* Modal animation */
+
+.course-modal {
+  animation: modalZoom 0.35s ease;
+}
+
+/* Keyframes */
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes modalZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.9);
+  }
+
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
