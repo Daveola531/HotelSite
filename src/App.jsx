@@ -514,7 +514,7 @@ const Footer = () => {
           <div className="col-md-4">
             <h5>Contact</h5>
             <p>hello@learnhub.com</p>
-            <p>+234 800 000 0000</p>
+            <p>+234 8121232584</p>
           </div>
         </div>
 
